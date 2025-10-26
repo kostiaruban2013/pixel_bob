@@ -1,0 +1,92 @@
+/* Головна */
+body{
+position: relative;
+width: 622px;
+height: 544px;
+
+background: #DAFE0F;}
+
+
+
+/* Pixel Bob вітає вас */
+.text1{
+position: absolute;
+width: 330px;
+height: 50px;
+left: 183px;
+top: 37px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+
+color: #000000;
+}
+
+
+
+/* image 1 */
+.img1{
+position: absolute;
+width: 88px;
+height: 75px;
+left: 0px;
+top: 96px;
+
+background: url(image\ 1.svg);    
+}
+
+
+
+/* kurbun0 */
+.text2{
+position: absolute;
+width: 157px;
+height: 43px;
+left: 97px;
+top: 112px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+
+color: #000000;    
+}
+
+
+
+
+/* Натисни на зображення шоб дізнатися графік стріму */
+.text3{
+position: absolute;
+width: 379px;
+height: 21px;
+left: 121px;
+top: 244px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 29px;
+
+color: #000000;    
+}
+
+
+/* image 2 */
+.a1{
+position: absolute;
+width: 77px;
+height: 76px;
+left: 20px;
+top: 229px;
+
+background: url(image\ 2.svg);   
+}
+
+
